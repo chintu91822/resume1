@@ -1,18 +1,104 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Resume page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasanna Kumar - Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .resume-container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        header {
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            color: #2c3e50;
+            font-size: 2.2em;
+            text-transform: uppercase;
+        }
+        .contact-info {
+            color: #666;
+            font-size: 0.95em;
+            margin-top: 5px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            font-size: 1.3em;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .skills-list li {
+            background: #2c3e50;
+            color: #fff;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+    </style>
 </head>
 <body>
+    <div class="resume-container">
+        <header>
+            <h1>Prasanna Kumar</h1>
+            <div class="contact-info">
+                Email: prasanna.kumar@example.com | Phone: +91 98765 43210 | Location: India
+            </div>
+        </header>
 
-    <label>Name:</label><br>
-  <h1>prasanna kumar</h1>
+        <section>
+            <h2>Summary</h2>
+            <p>Motivated Bachelor's degree graduate with strong foundational knowledge in software development, object-oriented programming, and problem-solving using Python and Java.</p>
+        </section>
 
-    <label>Education:</label><br>
-<h2>bachlour degree</h2>
-    
+        <section>
+            <h2>Education</h2>
+            <p><strong>Bachelor's Degree</strong><br>
+            University Name | Graduation Year</p>
+        </section>
 
-    <label>skills:</label><br>
-    <h3>python java</h3>
+        <section>
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>HTML & CSS</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <ul>
+                <li><strong>Project Title 1:</strong> Brief description of what you built using Python or Java and the problem it solved.</li>
+                <li><strong>Project Title 2:</strong> Brief description of another academic or personal project.</li>
+            </ul>
+        </section>
+    </div>
 </body>
 </html>
-
